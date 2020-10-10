@@ -1,0 +1,1 @@
+Data is for managing the game's data, loading it, etc.
