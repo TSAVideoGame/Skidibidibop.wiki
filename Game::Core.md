@@ -1,0 +1,1 @@
+Core parts of the game. The Core class, the basic game objects, manager classes, game states, etc.
