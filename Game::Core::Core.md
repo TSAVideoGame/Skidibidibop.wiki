@@ -1,0 +1,1 @@
+The core class of the engine. It has the input, update, and render methods and is basically the heart of the engine
