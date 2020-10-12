@@ -6,6 +6,6 @@ The goal is for there to be a separation between the data and the game, that way
 or you can use the the custom data files in a different engine. It may not be implemented the best way but that is the goal.
 
 ## Related pages
-- (Data::Parser)[https://github.com/TSAVideoGame/Skidibidibop/wiki/Data::Parser]
-- (Data::Save)[https://github.com/TSAVideoGame/Skidibidibop/wiki/Data::Save]
-- (Data::Types)[https://github.com/TSAVideoGame/Skidibidibop/wiki/Data::Types]
+- [Data::Parser](https://github.com/TSAVideoGame/Skidibidibop/wiki/Data::Parser)
+- [Data::Save](https://github.com/TSAVideoGame/Skidibidibop/wiki/Data::Save)
+- [Data::Types](https://github.com/TSAVideoGame/Skidibidibop/wiki/Data::Types)
