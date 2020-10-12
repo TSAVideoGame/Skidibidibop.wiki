@@ -7,3 +7,6 @@ Contains the most basic game objects
 
 ## Object
 A commonly used game object which implements draw functionality, but still needs to have update defined.
+
+## Related Pages
+- [Manager](https://github.com/TSAVideoGame/Skidibidibop/wiki/Game::Core::Object::Manager)
