@@ -11,4 +11,5 @@ Top level pages:
 - [Game](https://github.com/TSAVideoGame/Skidibidibop/wiki/Game)
 
 ## To-Dos
-Include a link to the corresponding code if applicable
+- Include a link to the corresponding code if applicable
+- Overall improve the quality of the documentation
