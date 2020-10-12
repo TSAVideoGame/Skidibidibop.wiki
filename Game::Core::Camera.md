@@ -1,0 +1,1 @@
+A struct with the camera's properties
